@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/wallpaper"
+    tools:context="com.example.asus.soclean.LoginActivity">
+
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="50dp"
+                android:text="SOClean Laundry"
+                android:textAlignment="center"
+                android:textColor="#fff"
+                android:textSize="30sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_margin="5dp"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Pesan Laundry antar Jemput semudah menyentuh layar ponselmu"
+                android:textAlignment="center"
+                android:textColor="#fff"
+                android:textStyle="italic"
+                android:textSize="17dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="30dp"
+                android:text="Login"
+                android:textAlignment="center"
+                android:textSize="25sp"
+                android:textColor="#fff"/>
+
+            <EditText
+                android:id="@+id/phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="20dp"
+                android:hint="Phone"
+                android:text="085727883381"
+                android:inputType="number"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColor="#fff"
+                android:textColorHint="#fff" />
+
+
+            <EditText
+                android:id="@+id/password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="password"
+                android:text="123456"
+                android:imeActionId="@+id/login"
+                android:imeOptions="actionUnspecified"
+                android:inputType="textPassword"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:layout_margin="20dp"
+                android:textColorHint="#fff"
+                android:textColor="#fff"/>
+            <Button
+                android:layout_gravity="center"
+                android:id="@+id/email_sign_in_button"
+                android:layout_width="200dp"
+                android:layout_height="30dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="30dp"
+                android:text="SIGN IN"
+                android:textStyle="bold"
+                android:background="@drawable/buttonstyleselector"
+                android:textColor="@color/black"/>
+            <Button
+                android:background="@null"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Belum punya akun ?
+Daftar disini . . . ."
+                android:textAlignment="center"
+                android:textSize="15sp"
+                android:textColor="#fff"
+                android:onClick="toRegister"/>
+
+</LinearLayout>

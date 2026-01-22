@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">SOClean</string>
+    <string name="title_activity_login">Sign in</string>
+
+    <!-- Strings related to login -->
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="error_invalid_email">This email address is invalid</string>
+    <string name="error_invalid_password">This password is too short</string>
+    <string name="error_incorrect_password">This password is incorrect</string>
+    <string name="error_field_required">This field is required</string>
+    <string name="permission_rationale">"Contacts permissions are needed for providing email completions."</string>
+    <string name="title_activity_menuu">Menuu</string>
+    <string name="cuci_kering_dan_lipat">Baju dicuci dan dilipat</string>
+    <string name="title_activity_main2">Main2Activity</string>
+    <string name="action_settings">Settings</string>
+    <string name="section_format">Hello World from section: %1$d</string>
+
+
+    <!-- Slide 1 Title and Description -->
+    <string name="slide_1_title">Selamat Datang</string>
+    <string name="slide_1_description">Sekarang pesan laundry antar jemput jadi mudah</string>
+
+    <!-- Slide 2 Title and Description -->
+    <string name="slide_2_title">Pilih Tempat Favorit kamu</string>
+    <string name="slide_2_description">Pilih Laundry terdekat atau yang menjadi favorit kamu</string>
+
+    <!-- Slide 3 Title and Description -->
+    <string name="slide_3_title">Pesan Sekarang</string>
+    <string name="slide_3_description">Pesan Kapanpun dan dimanapun, kami akan sigap menjemput cucian kamu</string>
+
+    <!-- Slide 4 Title and Description -->
+    <string name="slide_4_title">Lacak Cucian kamu</string>
+    <string name="slide_4_description">Pantau langsung status cucian kamu sekarang juga</string>
+
+    <string name="my_preference">"com.abc.com.MyPref"</string>
+    <string name="my_preference_key">"com.abc.com.MyPrefKey"</string>
+
+
+    <string-array name="laundry_deskripsi">
+        <item>"One Descrp"</item>
+        <item>"Two Descrp"</item>
+        <item>"Three Descrp"</item>
+        <item>"Four Descrp"</item>
+        <item>"Five Descrp"</item>
+        <item>"Six Descrp"</item>
+        <item>"Seven Descrp"</item>
+        <item>"Eight Descrp"</item>
+        <item>"Nine Descrp"</item>
+        <item>"Ten Descrp"</item>
+    </string-array>
+    <string-array name="laundry_name">
+        <item>"One Laundry"</item>
+        <item>"Two Laundry"</item>
+        <item>"Three Laundry"</item>
+        <item>"Four Laundry"</item>
+        <item>"Five Laundry"</item>
+        <item>"Six Laundry"</item>
+        <item>"Seven Laundry"</item>
+        <item>"Eight Laundry"</item>
+        <item>"Nine Laundry"</item>
+        <item>"Ten Laundry"</item>
+    </string-array>
+    <string name="title_activity_home">Home</string>
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+
+</resources>

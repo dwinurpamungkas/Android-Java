@@ -1,0 +1,42 @@
+{
+  "project_info": {
+    "project_number": "609338108610",
+    "firebase_url": "https://socleanlaundry-e7f8f.firebaseio.com",
+    "project_id": "socleanlaundry-e7f8f",
+    "storage_bucket": "socleanlaundry-e7f8f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609338108610:android:2cde8026ee42e754",
+        "android_client_info": {
+          "package_name": "com.example.asus.soclean"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "609338108610-fkfp6rcsue4n255dkog5pk1odhnqvm4t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDz4B4u3_r9seHhEMgBd_qOQu8k6hW0jKI"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 1,
+          "other_platform_oauth_client": []
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

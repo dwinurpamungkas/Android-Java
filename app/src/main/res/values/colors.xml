@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bluebackground">#00BFFF</color>
+    <color name="black">#000000</color>
+    
+    
+    
+    <color name="colorSlide">#ffffff</color>
+    
+    <color name="active_dots">#2196F3</color>
+    <color name="inactive_dots">#BBDEFB</color>
+
+    <color name="overlayBackground">#BBDEFB</color>
+    <color name="overlayActionBar">#0e0d0e</color>
+</resources>
